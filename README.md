@@ -10,14 +10,6 @@
 
 <br/><br/>
 
-<img src="src/earth.svg" alt="My tech world: skills orbiting a spinning Earth" width="100%"/>
-
-<br/>
-
-<img src="src/card.svg" alt="Behind the code" width="100%"/>
-
-<br/>
-
 <img src="src/stack.svg" alt="Tools change. Curiosity doesn't." width="100%"/>
 
 <br/>
@@ -35,19 +27,6 @@
 <a href="https://contra.com/pateldeval07"><img src="src/connect_contra.svg" alt="Contra" width="24%"/></a>
 
 </div>
-
----
-
-## 🏆 My GitHub Score, updated daily:
-
-<!--SCORE_START-->
-🏆 **GitHub Score:** 1070
-
-📊 Formula: (Commits ×0.5 + Stars ×5 + Forks ×3 + PRs ×4 + Issues ×2 + Followers ×2)
-
-🎮 **Level 2**
-[▓░░░░░░░░░] 14%
-<!--SCORE_END-->
 
 ---
 
@@ -112,12 +91,6 @@
 
 ---
 
-<!-- <div align="left">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" /> -->
-
-![](src/header_.png)
-
-
 <br/>
 
  <p align="center">
@@ -125,11 +98,9 @@
  <br>
    If you like my work, consider giving a ⭐ to my repositories and you can use by fork them, 
    <br>
-   I'm always open to collaborating on interesting projects, discussing AI/ML innovations.
+   I'm always open to collaborating on interesting Opportunities, discussing AI/ML innovations.
  </h3>
 </p>
-
-> "Ship beats perfect" - Currently exploring how AI changes everything about software development.
 
 ---
 
